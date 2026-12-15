@@ -2,7 +2,7 @@
 
 面向中文母语初学者的离线安卓日语学习应用，涵盖旅行、职场和日常交流。课程、插图与音频随应用提供，无需账号或在线模型。
 
-**[下载 Android 安装包](https://github.com/hn1044837367/hibi/raw/refs/heads/main/downloads/Hibi-1.0.apk)** · Android 8.0 及以上
+**[下载 Android 安装包](https://github.com/hn1044837367/hibi/releases/download/v1.0/Hibi-1.0.apk)** · [1.0 发布说明](https://github.com/hn1044837367/hibi/releases/tag/v1.0) · Android 8.0 及以上
 
 建议从首页「今日计划」选择零基础，先学五个平假名，再练问候。也可以从「学习 → 实用小课」直接选场景。
 
