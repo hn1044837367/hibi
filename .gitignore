@@ -1,0 +1,11 @@
+*.jks
+*.keystore
+*.pem
+*.key
+*.local
+.env*
+build/
+Hibi.html
+*.apk
+!downloads/Hibi-1.0.apk
+__pycache__/
