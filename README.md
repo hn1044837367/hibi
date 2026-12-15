@@ -1,4 +1,4 @@
-# 日语小站 Hibi 1.0
+﻿# 日语小站 Hibi 1.0
 
 面向中文母语初学者的离线安卓日语学习应用，涵盖旅行、职场和日常交流。课程、插图与音频随应用提供，无需账号或在线模型。
 
@@ -12,6 +12,14 @@
 - 本地保存学习进度，可从「我的 → 本地备份」导出。恢复会替换现有记录。
 
 部分音频为合成语音，阅读分级与手写判分仅供练习参考。资源来源与许可见应用内「我的 → 关于与资源说明」、assets/credits.json 和 assets/voice.txt。
+
+## 界面预览
+
+| 首页 | 假名练习 | 情景对话 |
+| --- | --- | --- |
+| ![首页](docs/screenshots/start.png) | ![假名练习](docs/screenshots/card.png) | ![情景对话](docs/screenshots/voice.png) |
+| **短文阅读** | **听力训练** | **复习** |
+| ![短文阅读](docs/screenshots/study.png) | ![听力训练](docs/screenshots/listen.png) | ![复习](docs/screenshots/review.png) |
 
 ## 开发与构建
 

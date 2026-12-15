@@ -1,0 +1,37 @@
+name: Publish Hibi 1.0
+on:
+  push:
+    tags: ['v1.0']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'hn1044837367/hibi'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish Android APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          cd downloads
+          sha=641eabacca38ba86d37851f54e5960f236154b443f107feea55d4f7b5fe805c9
+          echo "$sha  Hibi-1.0.apk" | sha256sum -c -
+          cat > notes.md <<EOF
+          请在下方 Assets 中下载 **Hibi-1.0.apk**，在 Android 8.0 或更高版本的手机上打开安装。Source code 是源码压缩包。
+
+          - 从平假名和片假名开始，支持描红、默写和听写。
+          - 通过旅行、职场和日常对话练习听力，支持慢速朗读。
+          - 内含 3,140 张词卡、100 项语法练习和 300 篇分级短文。
+          - 课程和音频可离线使用，学习进度保存在设备上。部分朗读为合成语音。
+
+          SHA-256
+
+              $sha
+          EOF
+          gh release create v1.0 Hibi-1.0.apk --repo "$GITHUB_REPOSITORY" --verify-tag --title "日语小站 1.0" --notes-file notes.md --latest
+          gh release download v1.0 --repo "$GITHUB_REPOSITORY" -p Hibi-1.0.apk -D "$RUNNER_TEMP/check"
+          cmp Hibi-1.0.apk "$RUNNER_TEMP/check/Hibi-1.0.apk"
